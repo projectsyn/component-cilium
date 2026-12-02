@@ -164,4 +164,4 @@ parameters:
       oc:
         registry: quay.io
         repository: appuio/oc
-        tag: v4.22@sha256:ce8beefb4a8db0293edc6766508c60e772f5540d1b593ebe492938955e9474c0
+        tag: v4.22@sha256:19032539b7e8759577a1156635c519d838c0fcaa5ce52e4f236caad5e2d07597
