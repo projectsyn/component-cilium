@@ -87,7 +87,7 @@ spec:
               env:
                 - name: CILIUM_NAMESPACE
                   value: cilium
-              image: quay.io/appuio/oc:v4.22@sha256:a40ab44b347bb095bb45e2caaf73f5deb3d58a910914bc54cc933e177eb2a0fb
+              image: quay.io/appuio/oc:v4.22@sha256:43d78fdfe2a8a6bb4f3a329f3fb2507f28aa189f944f5e85bc217a9e5d84bd2c
               imagePullPolicy: IfNotPresent
               name: approve
               ports: []
