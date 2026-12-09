@@ -71,7 +71,7 @@ spec:
           env:
             - name: HOME
               value: /home
-          image: quay.io/appuio/oc:v4.22@sha256:19032539b7e8759577a1156635c519d838c0fcaa5ce52e4f236caad5e2d07597
+          image: quay.io/appuio/oc:v4.22@sha256:c18b9e64cf84a2abdc45ff85586ee1e95e3916a5bb4783c7d25f4924ca2d6a5e
           imagePullPolicy: IfNotPresent
           name: unmanage-olm-deployment
           ports: []
