@@ -103,7 +103,7 @@ spec:
           env:
             - name: HOME
               value: /home
-          image: quay.io/appuio/oc:v4.22@sha256:c18b9e64cf84a2abdc45ff85586ee1e95e3916a5bb4783c7d25f4924ca2d6a5e
+          image: quay.io/appuio/oc:v4.22@sha256:1e9312e1aea415e2c786ca35fa62a9d23ac8a2dff94a971808a70f11f300d953
           imagePullPolicy: IfNotPresent
           name: prepare-upgrade-to-clife
           ports: []
