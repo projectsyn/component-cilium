@@ -37,7 +37,7 @@ spec:
             - serve
           command:
             - hubble-relay
-          image: quay.io/cilium/hubble-relay:v1.19.11@sha256:9ce2e9f1084d873e9accdcde3b9381191e19a382a49d20afc3163659b97b1ec5
+          image: quay.io/cilium/hubble-relay:v1.19.12@sha256:dd4238a82f2a79eb6f2c7dad9b1560dbeca58abf7d068b2741bf3aee4cd28aef
           imagePullPolicy: IfNotPresent
           livenessProbe:
             failureThreshold: 12
