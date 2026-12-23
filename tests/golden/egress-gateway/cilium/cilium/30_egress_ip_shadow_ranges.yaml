@@ -37,7 +37,7 @@ spec:
             - -c
             - 'trap : TERM INT; sleep infinity & wait'
           env: []
-          image: quay.io/appuio/oc:v4.22@sha256:e98e13e3646ee779d13593baac18499c929a4467776440b072928c0b799c01d3
+          image: quay.io/appuio/oc:v4.22@sha256:0b0431c7350edf0c11020981fce6bbef431df8c4f76dcadf42afe5e336b61467
           imagePullPolicy: IfNotPresent
           name: sleep
           ports: []
